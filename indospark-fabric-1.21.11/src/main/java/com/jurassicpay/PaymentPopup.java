@@ -391,7 +391,7 @@ public final class PaymentPopup {
             float p = Math.max(0f, Math.min(1f, (t - 0.08f - i * 0.04f) / 0.78f));
             float dir = (i % 2 == 0) ? -1f : 1f;
             int px = sw / 2 + Math.round(dir * p * (sw * 0.46f) + (i - 2f) * 18f);
-            int py = Math.round(gy + 20 - p * (sh * 0.56f) + Math.sin(age * 0.016 + i) * 5);
+            int py = (int) Math.round(gy + 20 - p * (sh * 0.56f) + Math.sin(age * 0.016 + i) * 5);
             int flap = Math.sin(age * 0.022 + i * 1.4) > 0 ? -5 : 4;
             drawDetailedPterodactyl(g, px, py, dir > 0, flap, alpha, i % 2 == 0);
         }
